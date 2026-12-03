@@ -2,7 +2,7 @@
 
 Reference implementation for **FDE Module 03.1 (Tool Calling, MCP & Prompt-Injection Defense)**.
 
-This module shows how to define strict MCP tool schemas, detect common indirect prompt-injection patterns, isolate untrusted external text inside explicit data-only boundaries, and enforce tool origin and argument validation before executing tool handlers.
+This module implements an MCP-inspired, application-level tool registry and executor in Python. It is not a full MCP client or server and does not implement the MCP protocol lifecycle or transport.
 
 ## Repository Structure
 
